@@ -42,7 +42,7 @@ The analysis was developed entirely in **R**, using a modern *Tidyverse* approac
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/Labor-Macro-BR.git](https://github.com/your-username/Labor-Macro-BR.git)
+    git clone [https://github.com/your-username/Labor-Macro-BR.git](https://github.com/your-username/labor-market-br.git)
     ```
 
 2.  **Open the project in RStudio.**
