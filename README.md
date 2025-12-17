@@ -69,4 +69,13 @@ ggplot(renda_df, aes(x = time)) +
   labs(title = 'Nominal vs Real Income (PNADC)', y = 'R$')
 ```
 ---
+
+## 👥 Authors
+
+* **Lauro Aguiar**
+* **Márcia Borges**
+* **Maria Emília**
+* **Marina Barros**
+* **Pedro Paiano**
+
 This project is academic and educational in nature, developed within the scope of the Applied Macroeconomics course.
